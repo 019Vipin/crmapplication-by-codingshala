@@ -38,19 +38,16 @@ exports.signup = async (req, res) => {
             createdAt: userCreated.createdAt,
             updatedAt: userCreated.updatedAt
         };
-
         return res.status(201).send(postRes);
-
     } catch (err) {
-
         console.log("Error while creating user", err);
-
         return res.status(500).send({
-
             message: "Some internal error while creating the user"
-
         });
-
     }
-
 };
+
+/**
+ * controller  for the sign in flow
+ */
+
